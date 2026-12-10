@@ -1,3 +1,11 @@
+## 1.3.2 (Dec 10, 2026)
+
+* Require `ostruct` explicitly, so the gem loads on Ruby 4.0, where `ostruct` is a bundled gem rather than a default gem.
+* Require Ruby 3.0 or newer and add RubyGems metadata (`allowed_push_host`, `rubygems_mfa_required`).
+* Point the gemspec homepage to github.com/procore-oss/ruby-sdk.
+
+  *Jason Meridth*
+
 ## 1.3.1 (Jan 9, 2024)
 
 * Fix a bug with the retry logic in `with_response_handling` resulting in performing one more retry than expected .
